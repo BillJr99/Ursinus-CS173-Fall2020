@@ -112,4 +112,4 @@ Similarly, when converting the resulting orbital period from seconds to years, I
 * Repeat this process for the remaining planets, such that your program prints out all of the orbital periods when you run it.  For now, you can copy and paste your code and modify the variable values to do this, but we'll learn an easier way soon!
 * Don't forget to comment your code to describe what you are doing using `//`, and write up a README describing what you have done to accompany your submission.  You can save your README file in your project directory.
 
-[^1]: Developed by [Prof. Chris Tralie](https://www.ursinus.edu/live/profiles/4502-christopher-j-tralie)
+[^1]: Developed by [Prof. Chris Tralie](https://ursinus-archive.livewhale.net/live/profiles/4502-christopher-j-tralie)

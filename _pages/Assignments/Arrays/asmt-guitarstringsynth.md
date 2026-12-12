@@ -211,7 +211,7 @@ As with the square wave, there are more repetitions packed together over the sam
 </p>
 
 ## Main Programming Task: The Karplus-Strong Algorithm
-The square waves and sinusoids sound a bit dull and unrealistic (although a real clarinet does sound a bit [like a square wave](https://pages.mtu.edu/~suits/clarinet.html)). But it is possible to make a very realistic plucked guitar sound with a surprisingly simple algorithm known as the [Karplus-Strong Algorithm](https://en.wikipedia.org/wiki/Karplus%E2%80%93Strong_string_synthesis), which is the starting point for [all of the digital synthesizers](https://en.wikipedia.org/wiki/Digital_waveguide_synthesis) used in the 80s and beyond. Your job in this assignment will be to implement the Karplus-Strong algorithm in several stages by filling in three methods in `GuitarString.java`.
+The square waves and sinusoids sound a bit dull and unrealistic (although a real clarinet does sound a bit [like a square wave](https://web.archive.org/web/20230328114623/https://pages.mtu.edu/~suits/clarinet.html)). But it is possible to make a very realistic plucked guitar sound with a surprisingly simple algorithm known as the [Karplus-Strong Algorithm](https://en.wikipedia.org/wiki/Karplus%E2%80%93Strong_string_synthesis), which is the starting point for [all of the digital synthesizers](https://en.wikipedia.org/wiki/Digital_waveguide_synthesis) used in the 80s and beyond. Your job in this assignment will be to implement the Karplus-Strong algorithm in several stages by filling in three methods in `GuitarString.java`.
 
 ### Part 1: Getting the Period (25%)
 
@@ -351,5 +351,5 @@ playFile("HappyBirthday.txt");
 #### Hints
 * If you have a String `s` of comma-separated values, then `s.split(",")` will return an array of Strings that are on either side of the commas. For instance, `"11,12,13".split(",")` will return the array `{"11", "12", "13"}`. You will then need to convert each to the correct type. The function `Integer.parseInt(string)` will convert a string to an integer, and the function `Double.parseDouble(string)` will convert a string to a double.
 
-[^1]: Developed by [Prof. Chris Tralie](https://www.ursinus.edu/live/profiles/4502-christopher-j-tralie)
+[^1]: Developed by [Prof. Chris Tralie](https://ursinus-archive.livewhale.net/live/profiles/4502-christopher-j-tralie)
 [^2]: Adapted from [Princeton COS126 course](https://www.cs.princeton.edu/courses/archive/spring19/cos126/assignments/guitar-hero/)

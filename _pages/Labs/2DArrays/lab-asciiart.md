@@ -195,4 +195,4 @@ As an optional part of this assignment, students may create a submission as part
 
 In your README, in addition to the standard questions, please also indicate if you have a submission for the art contest. If so, do you give your permission to post publicly on the class web site? What name/pseudonym should I use when posting?
 
-[^1]: Developed by [Prof. Chris Tralie](https://www.ursinus.edu/live/profiles/4502-christopher-j-tralie)
+[^1]: Developed by [Prof. Chris Tralie](https://ursinus-archive.livewhale.net/live/profiles/4502-christopher-j-tralie)
